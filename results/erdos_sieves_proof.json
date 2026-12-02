@@ -1,0 +1,42 @@
+{
+  "schema": "welthus_erdos_sieves_proof.v1",
+  "ts_utc": "2026-12-02T09:43:42Z",
+  "erdos_945_200k": {
+    "n_max": 200000,
+    "threads": 8,
+    "F_exact": 10,
+    "witness_n": 95498,
+    "max_tau": 160,
+    "elapsed_s": 0.000471
+  },
+  "erdos_945_main": {
+    "n_max": 50000000,
+    "threads": 8,
+    "F_exact": 13,
+    "witness_n": 16475963,
+    "max_tau": 672,
+    "elapsed_s": 0.079817
+  },
+  "auxiliary_sieves": {
+    "prime_count": {
+      "limit": 1000000,
+      "pi_n": 78498,
+      "elapsed_s": 0.00134
+    },
+    "carmichael_totient": {
+      "n_checked": 100000,
+      "partner_bound_m": 1000000,
+      "unresolved_count": 0,
+      "largest_smallest_partner": {
+        "n": 99536,
+        "m": 93315
+      },
+      "elapsed_s": 0.004987
+    }
+  },
+  "source_sha256": {
+    "erdos945_sieve.c": "4c07b0dfe1bbe5fb6fc015e7834f7edaae975e4c070c7610b0cd29e96d97bba8",
+    "prime_gap_kernel.c": "b7a78ab2f931d66afc3c8307596b4f3615cfe8aeba8a96ae5fe3605704490409"
+  },
+  "receipt_sha256": "64ed7be3a2be2257703f7ce5b5a657455c227179cd827403f32b5dfd8e46296a"
+}
